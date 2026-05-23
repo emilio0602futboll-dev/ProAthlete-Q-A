@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProAthlete Q&A</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>ProAthlete Q&A</h2>
+        <div class="busqueda">
+            <input type="text" placeholder="Buscar temas...">
+        </div>
+        <ul>
+            <li><a href="#">Explorar</a></li>
+            <li><a href="#">Mi Perfil</a></li>
+        </ul>
+    </nav>
+
+    <main class="contenedor">
+        <!-- Zona para crear la pregunta -->
+        <section class="crear-post">
+            <h3>Haz una pregunta a la comunidad</h3>
+            <input type="text" placeholder="Título de tu pregunta" class="input-titulo">
+            <textarea placeholder="Detalles de tu consulta..."></textarea>
+            <button id="btn-principal">Publicar Pregunta</button>
+        </section>
+
+        <!-- El muro (vacío al principio) -->
+        <section class="muro"></section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
